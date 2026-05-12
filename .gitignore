@@ -1,0 +1,32 @@
+# User config (contains cookies, tokens, personal data)
+config.json
+
+# Downloaded output
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+
+# Temp files
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Reference files that may contain personal data
+reference/html.html
+reference/image/
+
+# OS
+Thumbs.db
+.DS_Store

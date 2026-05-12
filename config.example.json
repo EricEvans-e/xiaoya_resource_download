@@ -1,0 +1,23 @@
+{
+  "_comment": {
+    "how_to_get_cookie": "1. 浏览器打开课程页面 2. F12 → Network 3. 刷新页面 4. 点任意请求 5. 复制 Request Headers 中的 Cookie 值",
+    "course_url": "粘贴浏览器地址栏的课程URL，例如: https://nankai.ai-augmented.com/app/jx-web/mycourse/{groupId}/resource/{resourceId}/{documentId}",
+    "method": "auto=先尝试API下载再降级为浏览器截图, api=强制API下载, browser=强制截图",
+    "browser_headless": "设为 false 可以看到浏览器操作过程，方便调试"
+  },
+  "cookie": "SESSION=你的session值; NK-prd-access-token=你的token值; NK-prd-login-schoolId=你的schoolId; NK-prd-refresh-token=你的refreshToken; NK-prd-language=zh-CN",
+  "course_url": "https://nankai.ai-augmented.com/app/jx-web/mycourse/6902426127692752530/resource/6902426127692752531/6977825744214861313",
+  "output_dir": "./output",
+  "method": "auto",
+  "browser": {
+    "headless": true,
+    "viewport_width": 1920,
+    "viewport_height": 1080,
+    "wait_after_scroll_ms": 1500
+  },
+  "download": {
+    "concurrency": 3,
+    "retry": 3,
+    "timeout": 60
+  }
+}
